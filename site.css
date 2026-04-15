@@ -1,0 +1,28 @@
+h1{
+    color: brown;
+    text-align: center;
+}
+p{color: aliceblue;}
+ul{
+    color: blue;
+
+}
+h2,h3,h4,h5,h6{
+    color: rgb(113, 111, 114);
+}
+
+img{
+    height: auto;
+    width: 300px;
+    display: block;
+    margin: auto;    
+    
+}
+body{
+    background-image: url("img/Fundos Computador.jpg");
+    background-size: cover;
+    background-position: center;
+
+    
+}
+
